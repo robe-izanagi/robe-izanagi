@@ -7,19 +7,9 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" alt="GitHub visitors" />
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="58%" valign="middle">
-      <p><strong>FULL STACK DEVELOPER</strong></p>
-      <h1>Robe</h1>
-      <h2>Web Expertise</h2>
-      <p>React on the frontend, Express and Node.js on the backend. Comfortable working with SQL and NoSQL databases.</p>
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <img src="./hero-code.svg" alt="Colorful code cards with a code symbol" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./hero-code.svg" alt="Full Stack Developer Robe. Web expertise: React frontend, Express and Node backend, and different databases. Code illustration on the right." width="100%" />
+</p>
 
 <h3>:hammer_and_wrench: Tech Stack</h3>
 <p align="left">
