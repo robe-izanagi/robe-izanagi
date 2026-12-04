@@ -1,20 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
-  <rect width="1200" height="420" rx="20" fill="#111113"/>
-  <path d="M40 76H1160" stroke="#303034"/>
-  <text x="48" y="50" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
-  <text x="42" y="192" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-5">Robe</text>
-  <circle cx="316" cy="157" r="8" fill="#FF7545"/>
-  <text x="48" y="250" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Web Expertise</text>
-  <text x="48" y="294" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">React frontend. Express + Node backend.</text>
-  <text x="48" y="326" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">Comfortable working with different databases.</text>
-  <rect x="884" y="68" width="238" height="190" rx="28" fill="#B5A0EA"/>
-  <rect x="918" y="101" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
-  <rect x="978" y="101" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
-  <rect x="1038" y="101" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
-  <rect x="958" y="94" width="198" height="242" rx="28" fill="#1B1B20" stroke="#484653" stroke-width="2"/>
-  <rect x="734" y="116" width="326" height="230" rx="28" fill="#FF7048"/>
-  <path d="M770 153H1024" stroke="#D95737" stroke-width="2"/>
-  <text x="770" y="247" fill="#17171D" font-family="Arial, sans-serif" font-size="76" font-weight="700">&lt;/&gt;</text>
-  <path d="M704 386V370H1126V352" stroke="#484653" stroke-width="2"/>
-  <circle cx="1126" cy="352" r="6" fill="#FF7545"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Robe - Full Stack Developer</title>
+  <desc id="description">React frontend, Express and Node backend, and experience with different databases.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#078DA6"/>
+      <stop offset="1" stop-color="#0757B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="430" fill="#0D1117"/>
+  <path d="M0 0H1200V174C1040 146 920 143 790 158C604 180 474 182 327 168C188 155 95 162 0 145V0Z" fill="url(#header)"/>
+  <path d="M0 147C152 176 242 164 364 169C520 177 611 183 779 158C947 133 1069 151 1200 174V198C1052 172 948 164 790 185C605 210 478 200 327 185C185 171 89 179 0 163V147Z" fill="#091724" opacity=".82"/>
+  <text x="48" y="48" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
+  <text x="42" y="147" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Robe</text>
+  <circle cx="300" cy="113" r="8" fill="#FF7545"/>
+  <text x="48" y="247" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Web Expertise</text>
+  <text x="48" y="289" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">React frontend. Express + Node backend.</text>
+  <text x="48" y="322" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">Comfortable working with different databases.</text>
+  <rect x="884" y="62" width="238" height="190" rx="28" fill="#B5A0EA"/>
+  <rect x="918" y="95" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="978" y="95" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="1038" y="95" width="34" height="26" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="958" y="88" width="198" height="242" rx="28" fill="#1B1B20" stroke="#484653" stroke-width="2"/>
+  <rect x="734" y="110" width="326" height="230" rx="28" fill="#FF7048"/>
+  <path d="M770 147H1024" stroke="#D95737" stroke-width="2"/>
+  <text x="770" y="241" fill="#17171D" font-family="Arial, sans-serif" font-size="76" font-weight="700">&lt;/&gt;</text>
+  <path d="M704 386V370H1126V346" stroke="#484653" stroke-width="2"/>
+  <circle cx="1126" cy="346" r="6" fill="#FF7545"/>
 </svg>
