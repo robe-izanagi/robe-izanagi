@@ -7,19 +7,22 @@
       <stop offset=".52" stop-color="#3D3B64"/>
       <stop offset="1" stop-color="#47325F"/>
     </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="1200" height="430"/>
+    </clipPath>
     <style>
-      @keyframes wave-drift {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(12px); }
+      @keyframes wave-swell {
+        0%, 100% { transform: translate(-24px, 0); }
+        50% { transform: translate(24px, 5px); }
       }
       .wave-primary, .wave-shadow {
         transform-box: fill-box;
         transform-origin: center;
-        animation: wave-drift 5s ease-in-out infinite alternate;
+        animation: wave-swell 8s ease-in-out infinite;
       }
       .wave-shadow {
         animation-duration: 6s;
-        animation-direction: alternate-reverse;
+        animation-direction: reverse;
       }
       @media (prefers-reduced-motion: reduce) {
         .wave-primary, .wave-shadow { animation: none; }
@@ -27,8 +30,10 @@
     </style>
   </defs>
   <rect width="1200" height="430" fill="#0D1117"/>
-  <path class="wave-primary" d="M0 20C145 30 258 34 382 29C550 23 650 20 804 30C964 40 1077 12 1200 22V160C1054 143 970 139 832 156C667 177 556 171 407 160C251 148 145 163 0 140V20Z" fill="url(#header)"/>
-  <path class="wave-shadow" d="M0 156C145 178 251 162 407 174C556 185 667 191 832 170C970 153 1054 157 1200 174V195C1054 178 970 174 832 191C667 212 556 206 407 195C251 183 145 199 0 177V156Z" fill="#101725" opacity=".88"/>
+  <g clip-path="url(#hero-clip)">
+    <path class="wave-primary" d="M-40 20C105 30 218 34 342 29C510 23 610 20 764 30C924 40 1037 12 1240 22V160C1094 143 1010 139 872 156C707 177 596 171 447 160C291 148 185 163 -40 140V20Z" fill="url(#header)"/>
+    <path class="wave-shadow" d="M-40 156C105 178 211 162 367 174C516 185 627 191 792 170C930 153 1014 157 1240 174V195C1094 178 1010 174 872 191C707 212 596 206 447 195C291 183 185 199 -40 177V156Z" fill="#101725" opacity=".88"/>
+  </g>
   <text x="48" y="48" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
   <text x="42" y="147" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Robe</text>
   <circle cx="300" cy="113" r="8" fill="#FF7545"/>
