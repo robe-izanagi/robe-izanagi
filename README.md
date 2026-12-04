@@ -1,32 +1,14 @@
 <p align="center">
-  <img src="./hero-code.svg" alt="Full Stack Developer Robe. Web expertise: React frontend, Express and Node backend, and different databases. Code illustration on the right." width="100%" />
+  <img src="./hero-code.svg" alt="Full Stack Developer Robe. React frontend, Express and Node backend, with an application flow diagram connecting the interface, API, and database." width="100%" />
 </p>
 <p align="right">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" alt="GitHub visitors" />
 </p>
 
-<h3>:hammer_and_wrench: Tech Stack</h3>
-<p align="left">
-  <strong>Backend &amp; Data</strong><br>
-  <img src="https://skillicons.dev/icons?i=php,nodejs,express,mysql,postgres,mongodb,supabase,sqlite" alt="PHP, Node.js, Express, MySQL, PostgreSQL, MongoDB, Supabase, SQLite" />
-</p>
-<p align="left">
-  <strong>Frontend &amp; Interfaces</strong><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,cs,dotnet" alt="HTML, CSS, JavaScript, React, TypeScript, C#, .NET" />
-</p>
-<p align="left">
-  <strong>Workflow &amp; Tooling</strong><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio" alt="Git, GitHub, Visual Studio Code, Postman, Android Studio" />
-</p>
-<p align="left">
-  <strong>Other Known Languages</strong><br>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,r" alt="C++, C, Python, Java, R" />
-</p>
+<hr>
 
-![GitHub Snake](https://raw.githubusercontent.com/robe-izanagi/robe-izanagi/refs/heads/output/github-snake-dark.svg)
-
-<h3>🌐 Connect</h3>
-<p>
+<h3 align="center">Find me on</h3>
+<p align="center">
   <a href="https://facebook.com/Robe.Farol" target="_blank">
     <img src="https://img.shields.io/badge/-Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook">
   </a>
@@ -37,6 +19,32 @@
     <img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord">
   </a>
 </p>
+
+<hr>
+
+<h3 align="center">:hammer_and_wrench: Tech Stack</h3>
+<p align="center">
+  <strong>Backend &amp; Data</strong><br>
+  <img src="https://skillicons.dev/icons?i=php,nodejs,express,mysql,postgres,mongodb,supabase,sqlite" alt="PHP, Node.js, Express, MySQL, PostgreSQL, MongoDB, Supabase, SQLite" />
+</p>
+<p align="center">
+  <strong>Frontend &amp; Interfaces</strong><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,cs,dotnet" alt="HTML, CSS, JavaScript, React, TypeScript, C#, .NET" />
+</p>
+<p align="center">
+  <strong>Workflow &amp; Tooling</strong><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio" alt="Git, GitHub, Visual Studio Code, Postman, Android Studio" />
+</p>
+<p align="center">
+  <strong>Other Known Languages</strong><br>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,r" alt="C++, C, Python, Java, R" />
+</p>
+
+<hr>
+
+![GitHub Snake](https://raw.githubusercontent.com/robe-izanagi/robe-izanagi/refs/heads/output/github-snake-dark.svg)
+
+<hr>
 
 <!-- FOOTER -->
 <p align="center">
