@@ -18,11 +18,11 @@
   </defs>
   <rect width="1200" height="430" fill="#0D1117"/>
   <g clip-path="url(#hero-clip)">
-    <path d="M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z" fill="url(#header)">
-      <animate class="wave-motion" attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z;M-40 20L-40 160Q260 140 560 175T1240 145L1240 20Z;M-40 20L-40 138Q260 174 560 146T1240 170L1240 20Z;M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z"/>
+    <path d="M-40 20L-40 138Q260 205 560 150T1240 174L1240 20Z" fill="url(#header)">
+      <animate class="wave-motion" attributeName="d" dur="10s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M-40 20L-40 138Q260 205 560 150T1240 174L1240 20Z;M-40 20L-40 170Q260 120 560 190T1240 140L1240 20Z;M-40 20L-40 125Q260 190 560 140T1240 190L1240 20Z;M-40 20L-40 138Q260 205 560 150T1240 174L1240 20Z"/>
     </path>
-    <path d="M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z" fill="#101725" opacity=".88">
-      <animate class="wave-motion" attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z;M-40 158Q260 141 560 176T1240 148L1240 184Q960 198 560 187T-40 197Z;M-40 140Q260 171 560 149T1240 169L1240 197Q960 181 560 208T-40 180Z;M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z"/>
+    <path d="M-40 140Q260 207 560 152T1240 176L1240 205Q960 190 560 231T-40 194Z" fill="#101725" opacity=".88">
+      <animate class="wave-motion" attributeName="d" dur="12s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-6s" values="M-40 140Q260 207 560 152T1240 176L1240 205Q960 190 560 231T-40 194Z;M-40 172Q260 122 560 192T1240 142L1240 190Q960 218 560 212T-40 228Z;M-40 127Q260 192 560 142T1240 192L1240 225Q960 200 560 241T-40 185Z;M-40 140Q260 207 560 152T1240 176L1240 205Q960 190 560 231T-40 194Z"/>
     </path>
   </g>
   <text x="48" y="48" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
