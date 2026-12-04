@@ -3,14 +3,15 @@
   <desc id="description">React frontend, Express and Node backend, and experience with different databases.</desc>
   <defs>
     <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#078DA6"/>
-      <stop offset="1" stop-color="#0757B2"/>
+      <stop stop-color="#394462"/>
+      <stop offset=".52" stop-color="#3D3B64"/>
+      <stop offset="1" stop-color="#47325F"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="430" fill="#0D1117"/>
-  <path d="M0 0H1200V174C1040 146 920 143 790 158C604 180 474 182 327 168C188 155 95 162 0 145V0Z" fill="url(#header)"/>
-  <path d="M0 147C152 176 242 164 364 169C520 177 611 183 779 158C947 133 1069 151 1200 174V198C1052 172 948 164 790 185C605 210 478 200 327 185C185 171 89 179 0 163V147Z" fill="#091724" opacity=".82"/>
-  <text x="48" y="48" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
+  <path d="M0 20C145 30 258 34 382 29C550 23 650 20 804 30C964 40 1077 12 1200 22V160C1054 143 970 139 832 156C667 177 556 171 407 160C251 148 145 163 0 140V20Z" fill="url(#header)"/>
+  <path d="M0 156C145 178 251 162 407 174C556 185 667 191 832 170C970 153 1054 157 1200 174V195C1054 178 970 174 832 191C667 212 556 206 407 195C251 183 145 199 0 177V156Z" fill="#101725" opacity=".88"/>
+  <text x="48" y="48" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
   <text x="42" y="147" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Robe</text>
   <circle cx="300" cy="113" r="8" fill="#FF7545"/>
   <text x="48" y="247" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Web Expertise</text>
