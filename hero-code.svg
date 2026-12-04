@@ -11,28 +11,19 @@
       <rect width="1200" height="430"/>
     </clipPath>
     <style>
-      @keyframes wave-swell {
-        0%, 100% { transform: translate(-24px, 0); }
-        50% { transform: translate(24px, 5px); }
-      }
-      .wave-primary, .wave-shadow {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: wave-swell 8s ease-in-out infinite;
-      }
-      .wave-shadow {
-        animation-duration: 6s;
-        animation-direction: reverse;
-      }
       @media (prefers-reduced-motion: reduce) {
-        .wave-primary, .wave-shadow { animation: none; }
+        .wave-motion { display: none; }
       }
     </style>
   </defs>
   <rect width="1200" height="430" fill="#0D1117"/>
   <g clip-path="url(#hero-clip)">
-    <path class="wave-primary" d="M-40 20C105 30 218 34 342 29C510 23 610 20 764 30C924 40 1037 12 1240 22V160C1094 143 1010 139 872 156C707 177 596 171 447 160C291 148 185 163 -40 140V20Z" fill="url(#header)"/>
-    <path class="wave-shadow" d="M-40 156C105 178 211 162 367 174C516 185 627 191 792 170C930 153 1014 157 1240 174V195C1094 178 1010 174 872 191C707 212 596 206 447 195C291 183 185 199 -40 177V156Z" fill="#101725" opacity=".88"/>
+    <path d="M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z" fill="url(#header)">
+      <animate class="wave-motion" attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z;M-40 20L-40 160Q260 140 560 175T1240 145L1240 20Z;M-40 20L-40 138Q260 174 560 146T1240 170L1240 20Z;M-40 20L-40 145Q260 180 560 154T1240 160L1240 20Z"/>
+    </path>
+    <path d="M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z" fill="#101725" opacity=".88">
+      <animate class="wave-motion" attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcMode="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z;M-40 158Q260 141 560 176T1240 148L1240 184Q960 198 560 187T-40 197Z;M-40 140Q260 171 560 149T1240 169L1240 197Q960 181 560 208T-40 180Z;M-40 147Q260 183 560 159T1240 161L1240 190Q960 178 560 201T-40 184Z"/>
+    </path>
   </g>
   <text x="48" y="48" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
   <text x="42" y="147" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Robe</text>
