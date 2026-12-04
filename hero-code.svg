@@ -31,38 +31,44 @@
   <text x="48" y="247" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="28" font-weight="700">Web Expertise</text>
   <text x="48" y="289" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">React frontend. Express + Node backend.</text>
   <text x="48" y="322" fill="#A4A4AA" font-family="Arial, sans-serif" font-size="20">Comfortable working with different databases.</text>
-  <g aria-label="Application flow from React interface to Node API and data store">
-    <rect x="740" y="74" width="438" height="272" rx="24" fill="#151923" stroke="#3B4050" stroke-width="2"/>
-    <circle cx="772" cy="105" r="5" fill="#FF7545"/>
-    <circle cx="790" cy="105" r="5" fill="#B5A0EA"/>
-    <circle cx="808" cy="105" r="5" fill="#8FD9B6"/>
-    <text x="770" y="137" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">APP FLOW</text>
-    <text x="1092" y="137" fill="#777D8B" font-family="Arial, sans-serif" font-size="12" text-anchor="end">01 — 03</text>
-    <path d="M878 219H899M1018 219H1039" stroke="#656B7A" stroke-width="2"/>
-    <path d="M878 219H899M1018 219H1039" stroke="#FF7545" stroke-width="2" stroke-dasharray="2 7">
-      <animate class="wave-motion" attributeName="stroke-dashoffset" values="0;-9" dur="1.1s" repeatCount="indefinite"/>
-    </path>
-    <path d="M894 214L900 219L894 224M1034 214L1040 219L1034 224" fill="none" stroke="#FF7545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="762" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#FF7545" stroke-width="2">
-      <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="0s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="782" y="185" width="76" height="48" rx="8" fill="#2B303B"/>
-    <path d="M782 198H858" stroke="#FF7545" stroke-width="2"/>
-    <circle cx="792" cy="192" r="2" fill="#FF7545"/>
-    <circle cx="800" cy="192" r="2" fill="#B5A0EA"/>
-    <path d="M791 212H808M791 220H831" stroke="#969BA8" stroke-width="3" stroke-linecap="round"/>
-    <text x="820" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">REACT UI</text>
-    <rect x="902" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#B5A0EA" stroke-width="2">
-      <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="1s" repeatCount="indefinite"/>
-    </rect>
-    <circle cx="960" cy="207" r="20" fill="#302C42"/>
-    <path d="M960 195V219M950 207H970M953 200L967 214M967 200L953 214" stroke="#B5A0EA" stroke-width="2" stroke-linecap="round"/>
-    <text x="960" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">NODE API</text>
-    <rect x="1042" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#8FD9B6" stroke-width="2">
-      <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="2s" repeatCount="indefinite"/>
-    </rect>
-    <ellipse cx="1100" cy="197" rx="23" ry="9" fill="#263A36" stroke="#8FD9B6" stroke-width="2"/>
-    <path d="M1077 197V225C1077 230 1087 234 1100 234S1123 230 1123 225V197M1077 211C1077 216 1087 220 1100 220S1123 216 1123 211" fill="none" stroke="#8FD9B6" stroke-width="2"/>
-    <text x="1100" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">DATA STORE</text>
+  <g>
+    <animateTransform class="wave-motion" attributeName="transform" type="translate" values="0 -2.5;0 2.5;0 -2.5" dur="16s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <g>
+      <animateTransform class="wave-motion" attributeName="transform" type="rotate" values="-0.45 959 210;0.45 959 210;-0.45 959 210" dur="18s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <g aria-label="Application flow from React interface to Node API and data store">
+        <rect x="740" y="74" width="438" height="272" rx="24" fill="#151923" stroke="#3B4050" stroke-width="2"/>
+        <circle cx="772" cy="105" r="5" fill="#FF7545"/>
+        <circle cx="790" cy="105" r="5" fill="#B5A0EA"/>
+        <circle cx="808" cy="105" r="5" fill="#8FD9B6"/>
+        <text x="770" y="137" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">APP FLOW</text>
+        <text x="1092" y="137" fill="#777D8B" font-family="Arial, sans-serif" font-size="12" text-anchor="end">01 — 03</text>
+        <path d="M878 219H899M1018 219H1039" stroke="#656B7A" stroke-width="2"/>
+        <path d="M878 219H899M1018 219H1039" stroke="#FF7545" stroke-width="2" stroke-dasharray="2 7">
+          <animate class="wave-motion" attributeName="stroke-dashoffset" values="0;-9" dur="1.1s" repeatCount="indefinite"/>
+        </path>
+        <path d="M894 214L900 219L894 224M1034 214L1040 219L1034 224" fill="none" stroke="#FF7545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="762" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#FF7545" stroke-width="2">
+          <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="782" y="185" width="76" height="48" rx="8" fill="#2B303B"/>
+        <path d="M782 198H858" stroke="#FF7545" stroke-width="2"/>
+        <circle cx="792" cy="192" r="2" fill="#FF7545"/>
+        <circle cx="800" cy="192" r="2" fill="#B5A0EA"/>
+        <path d="M791 212H808M791 220H831" stroke="#969BA8" stroke-width="3" stroke-linecap="round"/>
+        <text x="820" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">REACT UI</text>
+        <rect x="902" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#B5A0EA" stroke-width="2">
+          <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="1s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="960" cy="207" r="20" fill="#302C42"/>
+        <path d="M960 195V219M950 207H970M953 200L967 214M967 200L953 214" stroke="#B5A0EA" stroke-width="2" stroke-linecap="round"/>
+        <text x="960" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">NODE API</text>
+        <rect x="1042" y="166" width="116" height="126" rx="16" fill="#202530" stroke="#8FD9B6" stroke-width="2">
+          <animate class="wave-motion" attributeName="stroke-opacity" values=".55;1;.55" dur="3s" begin="2s" repeatCount="indefinite"/>
+        </rect>
+        <ellipse cx="1100" cy="197" rx="23" ry="9" fill="#263A36" stroke="#8FD9B6" stroke-width="2"/>
+        <path d="M1077 197V225C1077 230 1087 234 1100 234S1123 230 1123 225V197M1077 211C1077 216 1087 220 1100 220S1123 216 1123 211" fill="none" stroke="#8FD9B6" stroke-width="2"/>
+        <text x="1100" y="269" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">DATA STORE</text>
+      </g>
+    </g>
   </g>
 </svg>
