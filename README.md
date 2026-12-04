@@ -2,7 +2,7 @@
   <img src="./hero-code.svg" alt="Full Stack Developer Robe. React frontend, Express and Node backend, with an application flow diagram connecting the interface, API, and database." width="100%" />
 </p>
 <p>
-  <strong>Available for freelance</strong>
+  <img src="./freelance-status.svg" alt="Available for freelance" />
   <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" alt="GitHub visitors" />
 </p>
 
