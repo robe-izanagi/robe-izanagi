@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" fill="none">
+  <rect x="72" y="16" width="238" height="164" rx="26" fill="#B5A0EA"/>
+  <rect x="98" y="44" width="34" height="25" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="154" y="44" width="34" height="25" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="210" y="44" width="34" height="25" rx="2" stroke="#514474" stroke-width="2"/>
+  <rect x="242" y="34" width="104" height="180" rx="25" fill="#17171D" stroke="#484653" stroke-width="2"/>
+  <rect x="18" y="66" width="250" height="194" rx="25" fill="#FF7048"/>
+  <text x="42" y="96" fill="#422C28" font-family="Consolas, monospace" font-size="12" letter-spacing="1">APPLICATION / 01</text>
+  <path d="M42 111H244" stroke="#D95737" stroke-width="2"/>
+  <text x="42" y="186" fill="#17171D" font-family="Arial, sans-serif" font-size="66" font-weight="700">&lt;/&gt;</text>
+  <text x="42" y="232" fill="#422C28" font-family="Consolas, monospace" font-size="12" letter-spacing="1">BUILD. TEST. SHIP.</text>
+  <path d="M12 286V274H326V244" stroke="#484653" stroke-width="2"/>
+  <circle cx="326" cy="244" r="5" fill="#FF7048"/>
+</svg>
