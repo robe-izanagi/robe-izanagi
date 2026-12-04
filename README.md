@@ -3,14 +3,35 @@
 </p>
 
 <h1 align="center">Helloooo! I'm Robe ☕︎</h1>
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" />
+<p align="right">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" alt="GitHub visitors" />
+</p>
 
-<h3 align="center">:hammer_and_wrench: Languages and Tools</h3>
+<h3 align="center">:hammer_and_wrench: Tech Stack</h3>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cs,c,cpp,java,js,ts,dart,r,php,html,css,react,nodejs,express,mysql,mongodb,postgres,supabase,github" alt="Skills and tools"/>
-  </a>
+  <strong>Web App - Frontend</strong><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts" alt="HTML, CSS, JavaScript, React, TypeScript" />
+</p>
+
+<p align="center">
+  <strong>Backend</strong><br>
+  <img src="https://skillicons.dev/icons?i=php,nodejs,express" alt="PHP, Node.js, Express" />
+</p>
+
+<p align="center">
+  <strong>Database</strong><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase" alt="MySQL, PostgreSQL, MongoDB, Supabase" />
+</p>
+
+<p align="center">
+  <strong>Mobile App</strong><br>
+  <img src="https://skillicons.dev/icons?i=react,ts" alt="React Native, TypeScript" />
+</p>
+
+<p align="center">
+  <strong>Desktop App</strong><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,sqlite" alt="C#, .NET, MySQL, SQLite" />
 </p>
 
 ![GitHub Snake](https://raw.githubusercontent.com/robe-izanagi/robe-izanagi/refs/heads/output/github-snake-dark.svg)
