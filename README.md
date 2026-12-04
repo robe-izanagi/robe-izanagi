@@ -1,14 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Helloooo!%20I'm%20Robe&fontSize=60&fontAlignY=35&animation=twinkling" width="100%">
+  <img src="./hero-code.svg" alt="Full Stack Developer Robe. Web expertise: React frontend, Express and Node backend, and different databases. Code illustration on the right." width="100%" />
 </p>
-
-<h1 align="center">Helloooo! I'm Robe ☕︎</h1>
 <p align="right">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=robe-izanagi.robe-izanagi&left_color=%23000000&right_color=%23099012&logo=github" alt="GitHub visitors" />
-</p>
-
-<p align="center">
-  <img src="./hero-code.svg" alt="Full Stack Developer Robe. Web expertise: React frontend, Express and Node backend, and different databases. Code illustration on the right." width="100%" />
 </p>
 
 <h3>:hammer_and_wrench: Tech Stack</h3>
