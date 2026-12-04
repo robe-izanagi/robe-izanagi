@@ -7,10 +7,28 @@
       <stop offset=".52" stop-color="#3D3B64"/>
       <stop offset="1" stop-color="#47325F"/>
     </linearGradient>
+    <style>
+      @keyframes wave-drift {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(12px); }
+      }
+      .wave-primary, .wave-shadow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: wave-drift 5s ease-in-out infinite alternate;
+      }
+      .wave-shadow {
+        animation-duration: 6s;
+        animation-direction: alternate-reverse;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-primary, .wave-shadow { animation: none; }
+      }
+    </style>
   </defs>
   <rect width="1200" height="430" fill="#0D1117"/>
-  <path d="M0 20C145 30 258 34 382 29C550 23 650 20 804 30C964 40 1077 12 1200 22V160C1054 143 970 139 832 156C667 177 556 171 407 160C251 148 145 163 0 140V20Z" fill="url(#header)"/>
-  <path d="M0 156C145 178 251 162 407 174C556 185 667 191 832 170C970 153 1054 157 1200 174V195C1054 178 970 174 832 191C667 212 556 206 407 195C251 183 145 199 0 177V156Z" fill="#101725" opacity=".88"/>
+  <path class="wave-primary" d="M0 20C145 30 258 34 382 29C550 23 650 20 804 30C964 40 1077 12 1200 22V160C1054 143 970 139 832 156C667 177 556 171 407 160C251 148 145 163 0 140V20Z" fill="url(#header)"/>
+  <path class="wave-shadow" d="M0 156C145 178 251 162 407 174C556 185 667 191 832 170C970 153 1054 157 1200 174V195C1054 178 970 174 832 191C667 212 556 206 407 195C251 183 145 199 0 177V156Z" fill="#101725" opacity=".88"/>
   <text x="48" y="48" fill="#FF7545" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FULL STACK DEVELOPER</text>
   <text x="42" y="147" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Robe</text>
   <circle cx="300" cy="113" r="8" fill="#FF7545"/>
